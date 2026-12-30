@@ -1,0 +1,16 @@
+{
+  "default": {
+    "cta": "Try these free AI & productivity tools I use:",
+    "links": [
+      "Top AI Tools Directory -> https://your-affiliate-link.com/ai-tools",
+      "Free Coding & Automation Starter -> https://github.com/Mukil630/yt-auto-factory-starter"
+    ]
+  },
+  "ai": {
+    "cta": "Best AI Tools for Creators (Free Trials):",
+    "links": [
+      "AI Voice & Video Suite -> https://your-affiliate-link.com/ai-voice",
+      "Cloud Hosting & Automation -> https://your-affiliate-link.com/cloud"
+    ]
+  }
+}
